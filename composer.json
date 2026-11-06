@@ -1,5 +1,5 @@
 {
-    "name": "xqkeji/xq-com-treegrid",
+    "name": "xqkeji/xq-res-treegrid",
     "description": "新齐通用后台管理页面系统的可拖动的树状表格页面的js、css等前端程序的composer包。",
     "type": "library",
     "license": "Apache-2.0",
@@ -18,7 +18,7 @@
             {
                 "cmd":["xqkeji\\composer\\Asset","copyDirs"],
                 "param":[{
-                    "vendor/xqkeji/xq-com-treegrid/src/":"resource/xq-treegrid/"
+                    "vendor/xqkeji/xq-res-treegrid/src/":"resource/xq-treegrid/"
                 }]
             }
         ],
@@ -26,13 +26,13 @@
             {
                 "cmd":["xqkeji\\composer\\Asset","rmDirs"],
                 "param":[{
-                    "vendor/xqkeji/xq-com-treegrid/src/":"resource/xq-treegrid/"
+                    "vendor/xqkeji/xq-res-treegrid/src/":"resource/xq-treegrid/"
                 }]
             },
             {
                 "cmd":["xqkeji\\composer\\Asset","copyDirs"],
                 "param":[{
-                    "vendor/xqkeji/xq-com-treegrid/src/":"resource/xq-treegrid/"
+                    "vendor/xqkeji/xq-res-treegrid/src/":"resource/xq-treegrid/"
                 }]
             }
         ],
@@ -40,7 +40,7 @@
             {
                 "cmd":["xqkeji\\composer\\Asset","rmDirs"],
                 "param":[{
-                    "vendor/xqkeji/xq-com-treegrid/src/":"resource/xq-treegrid/"
+                    "vendor/xqkeji/xq-res-treegrid/src/":"resource/xq-treegrid/"
                 }]
             }
         ]
