@@ -18,7 +18,7 @@
             {
                 "cmd":["xqkeji\\composer\\Asset","copyDirs"],
                 "param":[{
-                    "vendor/xqkeji/xq-res-treegrid/src/":"resource/xq-treegrid/"
+                    "vendor/xqkeji/xq-res-treegrid/src/":"www/assets/xq-treegrid/"
                 }]
             }
         ],
@@ -26,13 +26,13 @@
             {
                 "cmd":["xqkeji\\composer\\Asset","rmDirs"],
                 "param":[{
-                    "vendor/xqkeji/xq-res-treegrid/src/":"resource/xq-treegrid/"
+                    "vendor/xqkeji/xq-res-treegrid/src/":"www/assets/xq-treegrid/"
                 }]
             },
             {
                 "cmd":["xqkeji\\composer\\Asset","copyDirs"],
                 "param":[{
-                    "vendor/xqkeji/xq-res-treegrid/src/":"resource/xq-treegrid/"
+                    "vendor/xqkeji/xq-res-treegrid/src/":"www/assets/xq-treegrid/"
                 }]
             }
         ],
@@ -40,7 +40,7 @@
             {
                 "cmd":["xqkeji\\composer\\Asset","rmDirs"],
                 "param":[{
-                    "vendor/xqkeji/xq-res-treegrid/src/":"resource/xq-treegrid/"
+                    "vendor/xqkeji/xq-res-treegrid/src/":"www/assets/xq-treegrid/"
                 }]
             }
         ]
