@@ -1,7 +1,7 @@
 /*!
  * xq-treegrid v1.0.10 (https://xqkeji.cn/demo/xq-treegrid/)
  * Author xqkeji.cn
- * LICENSE SSPL-1.0
+ * LICENSE AGPL-3.0-only OR LicenseRef-xqkeji-commercial
  * Copyright 2026 xqkeji.cn
  */
  "use strict";
